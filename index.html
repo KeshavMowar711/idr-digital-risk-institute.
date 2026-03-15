@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute of Digital Risk | IDR</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <img src="assets/logo-full.svg" alt="Institute of Digital Risk">
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Open Menu">
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="main-nav" id="mainNav">
+                <a href="#about">About</a>
+                <a href="#pillars">Model</a>
+                <a href="#community">Community</a>
+                <a href="#contact" class="nav-cta">Register Interest</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section fade-up">
+            <div class="container">
+                <h1 class="hero-title">ADVANCING<br>THE FUTURE OF<br><span class="text-orange">DIGITAL RISK.</span></h1>
+                <p class="hero-subtitle">We train and deploy digital risk practitioners, forging the ultimate synthesis of rigorous academic collaboration and frontline industry practice.</p>
+                <div class="hero-actions">
+                    <a href="#pillars" class="btn btn-primary">Explore Programs</a>
+                    <a href="#contact" class="btn btn-secondary">Hire Talent</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section fade-up">
+            <div class="container about-grid">
+                <div class="about-label">
+                    <h2>01 / THE INSTITUTE</h2>
+                </div>
+                <div class="about-content">
+                    <p class="lead-text">IDR is an industry-led training and deployment institute engineered for the modern threat landscape.</p>
+                    <p>We prepare practitioners for digital, cyber, and technology risk roles within regulated, high-consequence environments. By bridging the gap between cutting-edge academic insight—via our UK university partnerships—and real-world, high-stakes project deployment, we create leaders who don't just manage risk; they master it.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pillars" class="pillars-section fade-up">
+            <div class="container">
+                <div class="section-header">
+                    <h2>02 / OUR MODEL</h2>
+                    <p>Train &mdash; Hire &mdash; Innovate &mdash; Deploy</p>
+                </div>
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <h3>ACADEMY</h3>
+                        <div class="divider"></div>
+                        <p>Immersive bootcamps and continuous training pipelines designed for both students entering the field and seasoned professionals upskilling for tomorrow.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h3>INNOVATION</h3>
+                        <div class="divider"></div>
+                        <p>Our incubation lab. Developing proprietary IP, forecasting future risk models, and establishing the gold standard for AI governance frameworks.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h3>ADVISORY</h3>
+                        <div class="divider"></div>
+                        <p>Strategic deployment. We help global organizations seamlessly implement complex, mandatory frameworks including NIST, ISO 27001, and NIS2.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="community" class="community-section fade-up">
+            <div class="container community-grid">
+                <div class="community-text">
+                    <h2>03 / THE NETWORK</h2>
+                    <p>Our community is an elite convergence of ambitious students, early-career professionals, and veteran practitioners. Focused heavily on sectors with zero margin for error—such as financial services and critical infrastructure—we provide the ultimate crucible for upskilling in digital and cyber risk.</p>
+                </div>
+                <div class="community-graphic">
+                    <img src="assets/logo-icon.svg" alt="IDR Cube" class="spinning-cube">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section fade-up">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2>04 / INITIATE</h2>
+                    <p>Register your interest to join the academy, hire our practitioners, or request advisory consultation.</p>
+                </div>
+                <form class="minimal-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Full Name">
+                        <label for="name">Full Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Email Address">
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="4" required placeholder="Your Inquiry"></textarea>
+                        <label for="message">Your Inquiry</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Institute of Digital Risk. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
